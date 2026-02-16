@@ -1,0 +1,132 @@
+.card {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  padding: 12px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.card:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+.card--conflict {
+  border: 2px solid #ff6b6b;
+  background: #ffe6e6;
+}
+
+.card--expanded {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.card-conflict-badge {
+  display: inline-block;
+  background: #ff6b6b;
+  color: white;
+  font-size: 11px;
+  padding: 4px 8px;
+  border-radius: 3px;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.card-title {
+  font-weight: 600;
+  flex: 1;
+  word-break: break-word;
+  color: #333;
+}
+
+.card-actions {
+  display: flex;
+  gap: 4px;
+  opacity: 1;
+  transition: opacity 0.2s;
+}
+
+.card-btn {
+  background: none;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  padding: 4px 6px;
+  border-radius: 3px;
+  transition: background 0.2s;
+}
+
+.card-btn:hover {
+  background: rgba(0, 0, 0, 0.1);
+}
+
+.card-details {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.card-description {
+  font-size: 13px;
+  color: #666;
+  margin: 0 0 8px 0;
+  line-height: 1.4;
+}
+
+.card-effort {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  margin: 8px 0;
+}
+
+.effort-label {
+  font-weight: 600;
+  color: #666;
+}
+
+.effort-display {
+  display: flex;
+  gap: 3px;
+}
+
+.effort-bar {
+  width: 12px;
+  height: 4px;
+  background: #4CAF50;
+  border-radius: 2px;
+}
+
+.effort-value {
+  font-weight: 600;
+  color: #333;
+  min-width: 20px;
+}
+
+.conflict-info {
+  margin-top: 8px;
+  padding: 8px;
+  background: #fff3cd;
+  border-left: 3px solid #ffc107;
+  border-radius: 3px;
+  font-size: 12px;
+}
+
+.conflict-warning {
+  color: #856404;
+}
+
+.conflict-warning div {
+  margin: 4px 0;
+  font-family: monospace;
+}
